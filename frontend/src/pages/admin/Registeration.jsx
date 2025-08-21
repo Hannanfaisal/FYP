@@ -4,9 +4,10 @@ import React, { useState } from 'react'
 import axios from 'axios'
 import { ToastContainer, toast } from 'react-toastify'
 import 'react-toastify/dist/ReactToastify.css'
-
+  // comment pushed to the main branch
 
 const Registeration = () => {
+ 
 
     const [name,setName] = useState("")
     const [cnic, setCNIC] = useState("")
