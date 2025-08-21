@@ -8,6 +8,7 @@ import ClipLoader from "react-spinners/ClipLoader";
 
 const Registeration = () => {
 
+    // update the comments again for testing commits
     //Update the comments in new branch 
     const [name,setName] = useState("")
     const [cnic, setCNIC] = useState("")
